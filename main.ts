@@ -12,16 +12,18 @@
 //      computer joke.
 //
 // The winning shape here is a triple beat of self-sabotage:
-// changed the code, forgot the code, left the spare key inside.
-// Each clause makes the reporter's position worse, and the final
-// word is the one that seals it. "At midnight" raises the stakes
-// without needing a single technical term.
+// changed the code, forgot it instantly, left the spare key
+// inside. Each clause makes the reporter's position worse, and
+// the final word is the one that seals it. The reporter still
+// frames the lock as the culprit ("won't let me in") while
+// confessing to everything in the same breath. "At midnight"
+// raises the stakes without needing a single technical term.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const LINE =
-  "Bug: smart lock locked me out at midnight after I changed the code, forgot it, and left the spare key inside";
+  "Bug: my smart lock won't let me in at midnight since I changed the code, forgot it instantly, and left the spare key inside";
 
 // The gate: one line, UTF-8, 1-200 characters, not only whitespace.
 const MIN_CHARS = 1;
